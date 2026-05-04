@@ -1,4 +1,4 @@
-# design-extract / extract-design 使用说明
+# 一个命令提取任何网站的完整设计系统
 
 ### 第一步：先找一个公开网站
 
