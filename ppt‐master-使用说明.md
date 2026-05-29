@@ -297,7 +297,7 @@
 ### 更新仓库
 
 ```powershell
-git -C "C:\Users\Computer\.agents\external\ppt-master" pull --ff-only origin main
+git -C "C:\Users\Computer\.agents\external\ppt-master" pull --rebase origin main
 ```
 
 ### 更新依赖
